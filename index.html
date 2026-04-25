@@ -21,7 +21,7 @@
 <body>
   <div class="wrap">
     <h1>Privacy Policy</h1>
-    <div class="meta">Sadarogya Sandhyavandanam • Last updated: 2026-03-23</div>
+    <div class="meta">Sadarogya Sandhyavandanam • Last updated: 2026-04-25</div>
     <div class="content">
 <h3 id="overview">Overview</h3>
 <p>Sadarogya Sandhyavandanam is an ad-free devotional app. We do not require account sign-in. This policy explains what data is used, where it is stored, and what third-party services are involved.</p>
@@ -30,6 +30,7 @@
 <li>We do not require you to create an account.</li>
 <li>We store app preferences (language, PDF settings, alarm toggles) locally on your device.</li>
 <li>If you enable location, your device location is used on-device to compute sunrise/sunset based timings; we do not upload your location to our servers.</li>
+<li>For trial period tracking and subscription validation, we store limited technical identifiers: device identifier (Android SSAID / iOS identifierForVendor) and install date.</li>
 <li>We do not ask for your name, phone number, or email inside the app.</li>
 </ul>
 <h3 id="payments">Payments</h3>
@@ -48,8 +49,8 @@
 <h3 id="third-party-services">Third-Party Services</h3>
 <ul>
 <li>Google Play Billing: for subscription processing.</li>
+<li>Supabase: used for trial management backend infrastructure. Data sent may include device identifier and install date; IP address may appear in standard server logs.</li>
 <li>Content hosting/download: PDFs may be downloaded from our storage provider (network requests may include your IP address in standard server logs).</li>
-<li>Audio background service (system notification for ongoing playback) may show media controls; it does not collect personal data.</li>
 </ul>
 <h3 id="data-storage-and-retention">Data Storage and Retention</h3>
 <p>Most app preferences are stored locally on your device and can be cleared by uninstalling the app or resetting app data.</p>
